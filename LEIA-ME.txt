@@ -1,0 +1,30 @@
+ELO MOVE | VERSÃO 48.0 — PACOTE DE HOMOLOGAÇÃO
+
+PUBLICAÇÃO
+1. Extraia o ZIP.
+2. Envie index.html para a pasta pública da hospedagem (por exemplo, public_html) ou para uma pasta exclusiva do ELO MOVE.
+3. Configure o endereço com HTTPS. Em caso de publicação em um subdiretório, abra a URL desse subdiretório.
+4. Abra o endereço em um navegador atualizado (Chrome ou Edge) e teste os perfis demonstrativos.
+
+Hospedagens que aceitam importação de ZIP de sites estáticos podem receber este pacote diretamente. Se a hospedagem exigir um diretório, selecione a pasta que contém index.html. Não é necessário instalar Node.js, PHP, banco de dados ou executar uma compilação para esta versão.
+
+REQUISITOS E LIMITAÇÕES
+- JavaScript, localStorage, IndexedDB e Web Crypto disponíveis. HTTPS é necessário para as funções de criptografia fora de localhost.
+- O visualizador e a extração de PDF usam PDF.js 4.10.38, carregado de cdn.jsdelivr.net. O acesso ao CDN e a execução de Web Workers devem ser permitidos pela rede e pelas políticas da hospedagem. O pacote não contém o PDF.js.
+- Não desative políticas de segurança corporativas para executar o portal. Solicite a validação da TI se a dependência for bloqueada.
+- O conteúdo da versão 48 foi mantido; foi acrescentada apenas a meta tag noindex, que solicita aos buscadores não indexar a página. Isso não é controle de acesso.
+- Trata-se de protótipo estático para homologação, com dados fictícios e credenciais demonstrativas. Não disponibilize como ambiente de produção ou use dados, documentos ou senhas reais. Prefira uma hospedagem privada com controle de acesso no servidor.
+- Login, perfis e permissões são simulados no navegador, não são segurança de servidor.
+- Cada navegador/armazém de origem tem sua própria base. Solicitações, treinamentos, monitorias, anexos, chats, diagnósticos e resultados não são sincronizados entre usuários ou dispositivos.
+- Os dados salvos em arquivos HTML locais ou em outro domínio não são transferidos automaticamente para a URL hospedada. Limpar dados do site pode apagar registros e arquivos locais.
+- Para uso real compartilhado, é necessário implementar servidor/API, autenticação e autorização de servidor, banco de dados, armazenamento de arquivos, auditoria, backups e controles de privacidade.
+
+CONTAS DEMONSTRATIVAS
+Administrador: admin / Admin@123
+Operador: 085001 / Demo@123
+Instrutor: 083001 / Demo@123
+Analista: 084001 / Demo@123
+Gerente de CX: 081003 / Demo@123
+
+VALIDAÇÃO
+O HTML foi conferido contra a versão 48 e todos os scripts passaram na verificação de sintaxe. O ambiente de teste bloqueou a navegação para localhost; a validação da hospedagem final e da dependência de PDF ainda precisa ocorrer na URL de destino.
